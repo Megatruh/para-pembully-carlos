@@ -1,0 +1,20 @@
+# File sementara & cache Python/editor
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+.DS_Store
+
+# File arsip/dump besar saat analisis (simpan lokal saja)
+*.pcap
+*.pcapng
+*.iso
+*.img
+*.zip
+*.tar.gz
+*.7z
+
+# Catatan lokal pribadi / secret
+.env
+*.secret
+
