@@ -53,8 +53,8 @@ Ekstrak string yang bisa dibaca, lalu cari baris yang berisi beberapa tanda
 bandit9@bandit:~$ strings data.txt | grep -E "=========="
 }7;========== the
 ========== password
-========== is
-========== B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+========== is				   
+========== B0s2khmbT9u0geKuOoVG************
 ```
 
 Di antara hasil tersebut, baris setelah `========== is` menunjukkan password
@@ -63,7 +63,7 @@ untuk level berikutnya.
 ## Password
 
 ```text
-B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
+B0s2khmbT9u0geKuOoVG************
 ```
 
 ## Catatan / Pembelajaran
